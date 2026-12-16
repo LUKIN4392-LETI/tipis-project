@@ -63,4 +63,3 @@
   Ссылка: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
 * **Описание датасета:** S. Matzka. Explainable Artificial Intelligence for Predictive Maintenance Applications // 2020 Third International Conference on Artificial Intelligence for Industries (AI4I). IEEE, 2020.
 * **Инструменты:** Python 3.12, pandas, numpy, matplotlib, seaborn, scikit-learn, joblib.
-* **Код:** написан самостоятельно, заимствованный код не использовался.
